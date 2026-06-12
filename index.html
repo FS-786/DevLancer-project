@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devlancer - Hire Expert Developers & Freelancers</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="enhancements.css">
+    <link rel="stylesheet" href="notifications.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo-container">
+                <svg class="logo-svg" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#0066ff;stop-opacity:1" />
+                            <stop offset="50%" style="stop-color:#0052cc;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#7d3dd4;stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="glowGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#0066ff;stop-opacity:0.3" />
+                            <stop offset="100%" style="stop-color:#7d3dd4;stop-opacity:0.3" />
+                        </linearGradient>
+                        <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+                            <feDropShadow dx="0" dy="3" stdDeviation="4" flood-opacity="0.15" flood-color="#0066ff"/>
+                        </filter>
+                    </defs>
+                    
+                    <!-- Glow Background Circle -->
+                    <circle cx="42" cy="40" r="38" fill="url(#glowGradient)" opacity="0.6" filter="url(#shadow)"/>
+                    
+                    <!-- Main Icon Circle -->
+                    <circle cx="42" cy="40" r="35" fill="url(#logoGradient)" opacity="0.1" stroke="url(#logoGradient)" stroke-width="1.5"/>
+                    
+                    <!-- Inner Circle Accent -->
+                    <circle cx="42" cy="40" r="31" fill="none" stroke="url(#logoGradient)" stroke-width="1" opacity="0.3"/>
+                    
+                    <!-- Code Icon Group -->
+                    <g filter="url(#shadow)">
+                        <!-- Left Bracket -->
+                        <path d="M 28 28 Q 20 40 28 52" fill="none" stroke="url(#logoGradient)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <!-- Right Bracket -->
+                        <path d="M 56 28 Q 64 40 56 52" fill="none" stroke="url(#logoGradient)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <!-- Center Dot Accent -->
+                        <circle cx="42" cy="40" r="4" fill="url(#logoGradient)"/>
+                        <!-- Dot Glow -->
+                        <circle cx="42" cy="40" r="6" fill="none" stroke="url(#logoGradient)" stroke-width="1.5" opacity="0.5"/>
+                    </g>
+                    
+                    <!-- DevLancer Text -->
+                    <g>
+                        <text x="92" y="50" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="28" font-weight="800" fill="url(#logoGradient)" letter-spacing="-0.5">DevLancer</text>
+                        <!-- Text Accent Underline -->
+                        <line x1="92" y1="58" x2="280" y2="58" stroke="url(#logoGradient)" stroke-width="2" opacity="0.3" stroke-linecap="round"/>
+                    </g>
+                </svg>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#categories" class="nav-link">Categories</a></li>
+                <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+                <li><a href="#sellers" class="nav-link">Top Sellers</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="btn-login">Login</button>
+                <button class="btn-signup">Sign Up</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Find & Hire Expert Freelancers</h1>
+                <p class="hero-subtitle">Connect with skilled developers, designers, and digital experts worldwide. Get your project done efficiently and affordably.</p>
+                <div class="search-box">
+                    <input type="text" placeholder="Search for services (e.g., Web Development, Logo Design)..." class="search-input">
+                    <button class="btn-search"><i class="fas fa-search"></i> Search</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <h3>50K+</h3>
+                        <p>Active Freelancers</p>
+                    </div>
+                    <div class="stat">
+                        <h3>100K+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat">
+                        <h3>$50M+</h3>
+                        <p>Money Earned</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <h2>Popular Categories</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Build responsive websites and web applications</p>
+                    <a href="#" class="category-link">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile Apps</h3>
+                    <p>Create iOS and Android applications</p>
+                    <a href="#" class="category-link">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Design beautiful user interfaces and experiences</p>
+                    <a href="#" class="category-link">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Backend Development</h3>
+                    <p>Build scalable server-side solutions</p>
+                    <a href="#" class="category-link">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Data Analysis</h3>
+                    <p>Analyze and visualize your data</p>
+                    <a href="#" class="category-link">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-pencil-alt"></i>
+                    </div>
+                    <h3>Content Writing</h3>
+                    <p>Get professional content created</p>
+                    <a href="#" class="category-link">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <h2>How Devlancer Works</h2>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Post Your Project</h3>
+                    <p>Describe your project needs and set your budget. The more details, the better proposals you'll receive.</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Get Proposals</h3>
+                    <p>Receive proposals from qualified freelancers. Compare their experience, ratings, and prices.</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Hire & Collaborate</h3>
+                    <p>Choose the perfect freelancer and start collaborating using our secure communication tools.</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Release Payment</h3>
+                    <p>Release payment securely after you're satisfied with the completed work.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Sellers Section -->
+    <section class="sellers" id="sellers">
+        <div class="container">
+            <h2>Top Rated Sellers</h2>
+            <!-- Filter bar (non-intrusive, uses existing visual language) -->
+            <div class="filter-bar" id="filterBar" style="margin-bottom:16px;display:flex;gap:8px;flex-wrap:wrap;">
+                <input id="freelancerSearch" class="search-input" type="text" placeholder="Search freelancers by name, skill or category..." style="flex:1;min-width:220px">
+                <button class="filter-btn" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="Web Developer">Web Development</button>
+                <button class="filter-btn" data-filter="Graphic Designer">Graphic Design</button>
+                <button class="filter-btn" data-filter="Content Writer">Content Writing</button>
+                <button class="filter-btn" data-filter="Digital Marketer">Digital Marketing</button>
+                <button class="filter-btn" data-filter="Video Editor">Video Editing</button>
+                <button class="filter-btn" data-filter="UI/UX Designer">UI/UX Design</button>
+            </div>
+            <div class="sellers-grid" id="sellersGrid">
+                <div class="seller-card">
+                    <div class="seller-image">
+                        <a href="profile1.html"><img src="https://i.pravatar.cc/150?img=1" alt="Seller"></a>
+                    </div>
+                    <span class="featured-badge" aria-hidden="true">Featured</span>
+                    <h3><a href="profile1.html">Alex Johnson</a></h3>
+                    <p class="seller-title">Full Stack Developer</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(4.98)</span>
+                    </div>
+                    <p class="seller-bio">Expert in React, Node.js, and MongoDB with 5+ years of experience</p>
+                    <a class="btn-contact" href="profile1.html">View Profile</a>
+                </div>
+
+                <div class="seller-card">
+                    <div class="seller-image">
+                        <a href="profile2.html"><img src="https://i.pravatar.cc/150?img=2" alt="Seller"></a>
+                    </div>
+                    <h3><a href="profile2.html">Sarah Williams</a></h3>
+                    <p class="seller-title">UI/UX Designer</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(4.97)</span>
+                    </div>
+                    <p class="seller-bio">Creative designer specializing in web and mobile app interfaces</p>
+                    <a class="btn-contact" href="profile2.html">View Profile</a>
+                </div>
+
+                <div class="seller-card">
+                    <div class="seller-image">
+                        <a href="profile3.html"><img src="https://i.pravatar.cc/150?img=3" alt="Seller"></a>
+                    </div>
+                    <span class="featured-badge" aria-hidden="true">Featured</span>
+                    <h3><a href="profile3.html">Mike Chen</a></h3>
+                    <p class="seller-title">Mobile App Developer</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span>(4.95)</span>
+                    </div>
+                    <p class="seller-bio">Experienced in iOS and Android development with Flutter</p>
+                    <a class="btn-contact" href="profile3.html">View Profile</a>
+                </div>
+
+                <div class="seller-card">
+                    <div class="seller-image">
+                        <a href="profile4.html"><img src="https://i.pravatar.cc/150?img=4" alt="Seller"></a>
+                    </div>
+                    <span class="featured-badge" aria-hidden="true">Featured</span>
+                    <h3><a href="profile4.html">Emily Rodriguez</a></h3>
+                    <p class="seller-title">Content Writer</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(4.99)</span>
+                    </div>
+                    <p class="seller-bio">Professional writer for blogs, articles, and web content</p>
+                    <a class="btn-contact" href="profile4.html">View Profile</a>
+                </div>
+
+                <div class="seller-card">
+                    <div class="seller-image">
+                        <a href="profile5.html"><img src="https://i.pravatar.cc/150?img=5" alt="Seller"></a>
+                    </div>
+                    <h3><a href="profile5.html">David Park</a></h3>
+                    <p class="seller-title">DevOps Engineer</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(4.96)</span>
+                    </div>
+                    <p class="seller-bio">Cloud infrastructure and deployment specialist</p>
+                    <a class="btn-contact" href="profile5.html">View Profile</a>
+                </div>
+
+                <div class="seller-card">
+                    <div class="seller-image">
+                        <a href="profile6.html"><img src="https://i.pravatar.cc/150?img=6" alt="Seller"></a>
+                    </div>
+                    <h3><a href="profile6.html">Lisa Thompson</a></h3>
+                    <p class="seller-title">Video Editor</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(4.98)</span>
+                    </div>
+                    <p class="seller-bio">Professional video editing and post-production services</p>
+                                        <a class="btn-contact" href="profile6.html">View Profile</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Marketplace statistics (non-intrusive, uses existing stat classes) -->
+        <section class="market-stats" style="padding:18px 0">
+            <div class="container">
+                <div class="hero-stats">
+                    <div class="stat"><h3 id="statFreelancers">6</h3><p>Total Freelancers</p></div>
+                    <div class="stat"><h3 id="statProjects">1,800+</h3><p>Completed Projects</p></div>
+                    <div class="stat"><h3 id="statClients">1,200+</h3><p>Happy Clients</p></div>
+                    <div class="stat"><h3 id="statActive">120</h3><p>Active Projects</p></div>
+                </div>
+            </div>
+        </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>What Our Users Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Devlancer helped me find the perfect developer for my startup. Professional, responsive, and delivered on time!"</p>
+                    <div class="testimonial-author">
+                        <strong>John Smith</strong>
+                        <span>Startup Founder</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"As a freelancer, Devlancer has given me steady work and great clients. The platform is reliable and secure."</p>
+                    <div class="testimonial-author">
+                        <strong>Maria Garcia</strong>
+                        <span>Freelance Designer</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The best freelance platform I've used. Easy to use, fair pricing, and excellent customer support!"</p>
+                    <div class="testimonial-author">
+                        <strong>Robert Wilson</strong>
+                        <span>Small Business Owner</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Get Started?</h2>
+            <p>Join thousands of satisfied clients and freelancers on Devlancer</p>
+            <div class="cta-buttons">
+                <button class="btn-primary">Find a Freelancer</button>
+                <button class="btn-secondary">Start Selling</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Devlancer</h4>
+                    <p>Your trusted platform for hiring and freelancing</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>For Clients</h4>
+                    <ul>
+                        <li><a href="#">Browse Freelancers</a></li>
+                        <li><a href="#">Post a Project</a></li>
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">Pricing</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>For Freelancers</h4>
+                    <ul>
+                        <li><a href="#">Find Work</a></li>
+                        <li><a href="#">Create Profile</a></li>
+                        <li><a href="#">Getting Started</a></li>
+                        <li><a href="#">Resources</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Devlancer. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="authModal" aria-hidden="true">
+        <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="authModalTitle" tabindex="-1">
+            <button class="modal-close" id="modalCloseBtn" aria-label="Close authentication form">×</button>
+            <div class="modal-header">
+                <button type="button" class="modal-tab active" data-tab="login">Login</button>
+                <button type="button" class="modal-tab" data-tab="signup">Sign Up</button>
+            </div>
+            <div class="modal-body">
+                <form id="loginForm" class="auth-form active">
+                    <h2 id="authModalTitle">Login to Devlancer</h2>
+                    <label for="loginEmail">Email</label>
+                    <input type="email" id="loginEmail" placeholder="you@example.com" required>
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" placeholder="Enter your password" required>
+                    <button type="submit" class="modal-submit">Login</button>
+                </form>
+                <form id="signupForm" class="auth-form">
+                    <h2>Create your account</h2>
+                    <label for="signupName">Full Name</label>
+                    <input type="text" id="signupName" placeholder="Your name" required>
+                    <label for="signupEmail">Email</label>
+                    <input type="email" id="signupEmail" placeholder="you@example.com" required>
+                    <label for="signupPassword">Password</label>
+                    <input type="password" id="signupPassword" placeholder="Create a password" required>
+                    <button type="submit" class="modal-submit">Sign Up</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

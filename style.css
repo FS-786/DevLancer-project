@@ -1,0 +1,121 @@
+/* Devlancer - Professional Styling (Glassmorphism, gradients, responsive)
+   Production-ready CSS with comments and responsive breakpoints */
+
+:root{
+  --bg:#0f1724;
+  --card-bg: rgba(255,255,255,0.06);
+  --glass: rgba(255,255,255,0.06);
+  --accent-1: #7c3aed; /* purple */
+  --accent-2: #06b6d4; /* teal */
+  --muted: rgba(255,255,255,0.65);
+  --glass-border: rgba(255,255,255,0.08);
+  --glass-blur: 10px;
+  --glass-shadow: 0 10px 30px rgba(2,6,23,0.6);
+  --max-width: 1200px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg,#031027 0%, #071029 100%);
+  color:#e6eef8;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+.container{max-width:var(--max-width);margin:0 auto;padding:0 20px}
+
+/* Navigation */
+.navbar{backdrop-filter: blur(6px);background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-bottom:1px solid rgba(255,255,255,0.03);}
+.nav-container{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px}
+.logo i{color:var(--accent-1)}
+.nav-menu{list-style:none;display:flex;gap:18px;margin:0;padding:0}
+.nav-menu a{color:var(--muted);text-decoration:none}
+.nav-buttons button{margin-left:8px}
+
+/* Hero */
+.hero{padding:48px 0}
+.hero-title{font-size:36px;margin:0 0 10px}
+.hero-subtitle{color:var(--muted);max-width:720px}
+.search-box{display:flex;margin-top:18px}
+.search-input{flex:1;padding:12px;border-radius:12px 0 0 12px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:inherit}
+.btn-search{padding:12px 16px;border-radius:0 12px 12px 0;border:0;background:linear-gradient(90deg,var(--accent-1),var(--accent-2));color:#fff}
+
+/* Sections */
+h2{margin:28px 0 12px}
+
+/* Sellers Grid */
+.sellers-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+.seller-card{background:var(--card-bg);border-radius:14px;padding:18px;position:relative;overflow:hidden;border:1px solid var(--glass-border);backdrop-filter:blur(var(--glass-blur));box-shadow:var(--glass-shadow);transition:transform .28s ease, box-shadow .28s ease}
+.seller-card:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(2,6,23,0.65)}
+.seller-image{width:64px;height:64px;border-radius:12px;overflow:hidden;margin-bottom:8px}
+.seller-image img{width:100%;height:100%;object-fit:cover;display:block}
+.seller-card h3{margin:0;font-size:18px}
+.seller-title{color:var(--muted);font-size:13px;margin:6px 0}
+.rating{color:#ffd166;margin:8px 0}
+.seller-bio{color:var(--muted);font-size:13px}
+.btn-contact{margin-top:10px;padding:8px 12px;border-radius:10px;border:0;background:linear-gradient(90deg,var(--accent-1),var(--accent-2));color:#fff;cursor:pointer}
+
+/* Profile Modal */
+.modal-overlay{position:fixed;inset:0;display:none;align-items:center;justify-content:center;padding:28px;background:rgba(2,6,23,0.6);z-index:60}
+.modal-overlay.show{display:flex}
+.profile-modal{width:100%;max-width:1100px;background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));border-radius:16px;padding:18px;border:1px solid var(--glass-border);backdrop-filter:blur(12px);transform:translateY(20px);opacity:0;transition:all .32s cubic-bezier(.2,.9,.2,1)}
+.modal-overlay.show .profile-modal{transform:translateY(0);opacity:1}
+.modal-close{position:absolute;right:18px;top:14px;background:transparent;border:0;color:var(--muted);font-size:26px;cursor:pointer}
+
+.profile-grid{display:grid;grid-template-columns:320px 1fr;gap:20px}
+.profile-left{padding:12px}
+.profile-photo{position:relative;width:100%;height:240px;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,0.04)}
+.profile-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.availability{position:absolute;left:12px;bottom:12px;background:linear-gradient(90deg,var(--accent-2),var(--accent-1));padding:6px 10px;border-radius:20px;font-weight:600;display:flex;gap:8px;align-items:center}
+.availability span{width:10px;height:10px;border-radius:50%;background:#0f0}
+.profile-left h2{margin:12px 0 4px}
+.profile-role{color:var(--muted);margin:0 0 12px}
+.profile-stats{display:flex;gap:12px;background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:8px;border-radius:10px}
+.profile-stats div{flex:1;text-align:center}
+.profile-meta p{margin:8px 0;color:var(--muted)}
+.profile-actions{display:flex;gap:10px;margin-top:12px}
+.btn-primary{background:linear-gradient(90deg,var(--accent-1),var(--accent-2));color:#fff;padding:10px 14px;border-radius:10px;border:0;cursor:pointer}
+.btn-outline{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px 14px;border-radius:10px;color:var(--muted);cursor:pointer}
+
+.profile-right{padding:12px}
+.profile-right h3{margin-top:0}
+.skills-list{display:flex;flex-wrap:wrap;gap:8px}
+.skill-badge{padding:8px 10px;background:linear-gradient(90deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));border-radius:999px;font-weight:600;border:1px solid rgba(255,255,255,0.03);}
+
+.portfolio-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px}
+.portfolio-grid img{width:100%;height:80px;object-fit:cover;border-radius:8px;border:1px solid rgba(255,255,255,0.03);cursor:pointer;transition:transform .18s}
+.portfolio-grid img:hover{transform:scale(1.06)}
+
+.reviews .review{padding:10px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:10px;margin-bottom:10px;border:1px solid rgba(255,255,255,0.03)}
+.reviews .author{font-weight:700}
+.reviews .meta{color:var(--muted);font-size:13px}
+
+/* Badges / accents */
+.badge{display:inline-block;padding:6px 10px;border-radius:999px;background:linear-gradient(90deg,var(--accent-1),var(--accent-2));color:#fff;font-weight:700}
+
+/* Responsive */
+@media (max-width:900px){
+  .profile-grid{grid-template-columns:1fr}
+  .profile-photo{height:200px}
+}
+@media (max-width:600px){
+  .hero-title{font-size:26px}
+  .sellers-grid{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
+  .profile-photo{height:180px}
+}
+
+/* Small utilities */
+.muted{color:var(--muted)}
+
+/* Accessibility focus */
+:focus{outline:2px solid rgba(124,58,237,0.25);outline-offset:2px}
+
+/* Simple animations for opening elements */
+.fade-in{animation:fadeIn .36s ease both}
+@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}} 
+
+/* end of stylesheet */

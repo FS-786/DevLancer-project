@@ -1,0 +1,23 @@
+/* enhancements.css - minimal, non-invasive styles for new elements
+   Keeps original styles intact; only adds styles for badges, filters and contact modal */
+
+.filter-btn{padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:inherit;cursor:pointer}
+.filter-btn.active{background:linear-gradient(90deg,#7c3aed,#06b6d4);color:#fff;border-color:transparent}
+.featured-badge{position:absolute;right:12px;top:12px;background:linear-gradient(90deg,#f59e0b,#ef4444);color:#081026;padding:6px 10px;border-radius:999px;font-weight:700;font-size:12px}
+
+/* Marketplace stats reuse hero-stats styles; ensure proper spacing on small screens */
+.market-stats .hero-stats{display:flex;gap:18px;flex-wrap:wrap}
+.market-stats .stat{flex:1;min-width:140px;text-align:center}
+
+/* Contact modal (created dynamically) */
+.contact-modal-overlay{position:fixed;inset:0;background:rgba(2,6,23,0.6);display:flex;align-items:center;justify-content:center;z-index:1000}
+.contact-modal{background:rgba(255,255,255,0.02);padding:18px;border-radius:12px;max-width:520px;width:100%;border:1px solid rgba(255,255,255,0.06)}
+.contact-modal h3{margin-top:0}
+.contact-modal label{display:block;margin-top:8px;font-weight:600}
+.contact-modal input,.contact-modal textarea{width:100%;padding:10px;margin-top:6px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+.contact-modal .modal-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:12px}
+
+@media (max-width:600px){
+  .filter-bar{flex-direction:column}
+  .featured-badge{right:8px;top:8px;padding:5px 8px;font-size:11px}
+}
